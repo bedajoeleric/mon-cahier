@@ -1,5 +1,5 @@
 // Garde l'application sur le téléphone pour qu'elle s'ouvre sans Internet. Les notes n'y passent pas.
-const V='mon-cahier-4',F=['./','index.html','manifest.webmanifest','icone.png'];
+const V='mon-cahier-5',F=['./','index.html','manifest.webmanifest','icone.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(F)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('mon-cahier-')&&x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||new URL(e.request.url).origin!==location.origin)return;
