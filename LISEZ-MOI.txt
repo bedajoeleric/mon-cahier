@@ -1,0 +1,11 @@
+MON CAHIER - mise en ligne avec GitHub Pages
+
+1. Sur github.com, creez un depot public, par exemple mon-cahier.
+2. Add file > Upload files : envoyez index.html, sw.js, manifest.webmanifest et icone.png.
+3. Settings > Pages > Deploy from a branch > main > /(root) > Save.
+4. Ouvrez l'adresse sur le telephone avec Chrome, puis menu > Ajouter a l'ecran d'accueil.
+5. Ouvrez-la une fois avec Internet. Ensuite, elle marche sans connexion.
+
+Les notes restent sur chaque telephone : elles ne sont jamais envoyees sur GitHub.
+Faites une sauvegarde chaque semaine dans Reglages.
+Effacer les donnees du navigateur efface aussi les notes.
